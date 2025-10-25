@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Modelo Instruccional ADDIE: Justificación y Aplicación en la Educación Digital</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --blue-900: #0b3d91;
+      --blue-700: #1e63b8;
+      --blue-400: #67a7e9;
+      --white: #ffffff;
+      --muted: #6b7280;
+      --card-bg: rgba(255,255,255,0.96);
+      --glass: rgba(255,255,255,0.08);
+      font-family: 'Open Sans', system-ui, -apple-system, 'Segoe UI', Roboto, 'Poppins', Arial;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      min-height:100vh;
+      background: linear-gradient(180deg, var(--blue-400) 0%, var(--blue-700) 60%);
+      color: var(--blue-900);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      padding:40px 20px;
+    }
+    .container{
+      max-width:1000px;
+      margin:0 auto;
+    }
+
+    header.site-header{
+      background: linear-gradient(135deg, rgba(255,255,255,0.12), rgba(255,255,255,0.04));
+      border-radius:14px;
+      padding:28px 32px;
+      text-align:center;
+      color: var(--white);
+      box-shadow: 0 8px 30px rgba(3,10,34,0.2);
+      margin-bottom:28px;
+      backdrop-filter: blur(6px);
+    }
+    header h1{
+      font-family: 'Poppins', sans-serif;
+      font-weight:700;
+      margin:0 0 8px 0;
+      font-size:1.9rem;
+      letter-spacing: -0.5px;
+    }
+    header p.subtitle{
+      margin:0 0 12px 0;
+      font-weight:600;
+      opacity:0.95;
+    }
+    .meta{
+      display:flex;
+      justify-content:center;
+      gap:18px;
+      flex-wrap:wrap;
+      color: rgba(255,255,255,0.9);
+      font-size:0.95rem;
+    }
+    main.card{
+      background: var(--card-bg);
+      border-radius:12px;
+      padding:28px;
+      box-shadow: 0 8px 20px rgba(13,25,60,0.06);
+      color: var(--blue-900);
+    }
+    section{margin-bottom:22px}
+    h2{
+      font-family:'Poppins', sans-serif;
+      color:var(--blue-900);
+      margin:0 0 10px 0;
+      font-size:1.2rem;
+    }
+    p{line-height:1.55; margin:0 0 12px 0; color:#12325a}
+    .lead{font-size:1.02rem}
+    .grid-2{
+      display:grid;
+      grid-template-columns: 1fr 320px;
+      gap:20px;
+    }
+    @media (max-width:880px){
+      .grid-2{grid-template-columns:1fr}
+    }
+    .phase-list{
+      display:flex;
+      flex-direction:column;
+      gap:12px;
+    }
+    .phase{
+      display:flex;
+      gap:12px;
+      align-items:flex-start;
+      padding:12px;
+      border-radius:10px;
+      background: linear-gradient(90deg, rgba(11,61,145,0.05), rgba(30,99,184,0.03));
+      border:1px solid rgba(11,61,145,0.06);
+    }
+    .phase .icon{
+      min-width:56px;
+      min-height:56px;
+      display:grid;
+      place-items:center;
+      border-radius:10px;
+      background: var(--white);
+      box-shadow: 0 4px 12px rgba(11,61,145,0.08);
+      font-weight:700;
+      color:var(--blue-700);
+    }
+    .phase h3{margin:0 0 4px 0; font-size:1rem}
+    .advantages{display:flex;flex-wrap:wrap; gap:12px}
+    .chip{background:var(--glass);padding:10px 12px;border-radius:999px;border:1px solid rgba(11,61,145,0.06);font-weight:600}
+    .infographic{display:flex;flex-direction:column;align-items:center;gap:8px;padding:12px;border-radius:10px;background:linear-gradient(180deg, rgba(11,61,145,0.04), rgba(255,255,255,0.02));}
+    .cycle-svg{max-width:260px;width:100%;height:auto}
+    footer{margin-top:18px;font-size:0.95rem;color:var(--muted);display:flex;justify-content:space-between;align-items:center;gap:12px}
+    .refs{background:#f7f9fc;padding:12px;border-radius:8px;border:1px solid #e6eef9}
+    .cite{font-size:0.95rem}
+    .button-download{display:inline-block;padding:10px 14px;border-radius:8px;background:var(--blue-700);color:var(--white);font-weight:700;text-decoration:none}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="site-header" role="banner">
+      <h1>Modelo Instruccional ADDIE: Justificación y Aplicación en la Educación Digital</h1>
+      <p class="subtitle">Trabajo académico sobre modelos instruccionales</p>
+      <div class="meta">
+        <div>Autores: <strong>Ing. Pablo Dasilva Villar</strong> · <strong>Jair González Padilla</strong></div>
+        <div>Año: <strong>2025</strong></div>
+      </div>
+    </header>
+
+    <main class="card" role="main">
+
+      <section id="introduccion">
+        <h2>📘 Introducción</h2>
+        <p class="lead">El diseño instruccional es un componente fundamental en la educación contemporánea —especialmente en entornos digitales— porque provee estructura, coherencia y criterios para tomar decisiones educativas fundamentadas. El modelo ADDIE se ha consolidado como uno de los marcos metodológicos más utilizados en la educación digital. Su flexibilidad, carácter iterativo y fundamento teórico lo convierten en una herramienta esencial para planificar, diseñar, desarrollar, implementar y evaluar experiencias de aprendizaje significativas.</p>
+      </section>
+
+      <section id="justificacion">
+        <h2>📚 Justificación de la elección del modelo ADDIE</h2>
+        <p>La elección del modelo instruccional <strong>ADDIE</strong> se basa en su equilibrio entre rigurosidad metodológica y flexibilidad operativa. A diferencia de modelos lineales o excesivamente especializados, ADDIE integra cinco fases dinámicas —Análisis, Diseño, Desarrollo, Implementación y Evaluación— que permiten una mejora continua y una respuesta efectiva ante los cambios del entorno educativo.</p>
+        <p>Este modelo garantiza la coherencia entre objetivos, contenidos y evaluación, y se adapta perfectamente a plataformas como Moodle, Canvas y Chamilo. Además, fomenta una práctica docente reflexiva y sustentada en evidencias, fortaleciendo la calidad educativa en entornos virtuales (Molenda, 2003; Kurt, 2018).</p>
+      </section>
+
+      <section id="fases" class="grid-2">
+        <div>
+          <h2>🌀 Fases del modelo ADDIE</h2>
+          <div class="phase-list">
+            <article class="phase" aria-labelledby="fase-analisis">
+              <div class="icon">A</div>
+              <div>
+                <h3 id="fase-analisis">Análisis</h3>
+                <p>Identificación de necesidades, perfil del alumnado y contexto educativo.</p>
+              </div>
+            </article>
+
+            <article class="phase" aria-labelledby="fase-diseno">
+              <div class="icon">D</div>
+              <div>
+                <h3 id="fase-diseno">Diseño</h3>
+                <p>Formulación de objetivos, selección de estrategias y recursos tecnológicos.</p>
+              </div>
+            </article>
+
+            <article class="phase" aria-labelledby="fase-desarrollo">
+              <div class="icon">D</div>
+              <div>
+                <h3 id="fase-desarrollo">Desarrollo</h3>
+                <p>Creación de materiales didácticos, recursos multimedia y actividades interactivas.</p>
+              </div>
+            </article>
+
+            <article class="phase" aria-labelledby="fase-implementacion">
+              <div class="icon">I</div>
+              <div>
+                <h3 id="fase-implementacion">Implementación</h3>
+                <p>Puesta en marcha del curso o programa formativo.</p>
+              </div>
+            </article>
+
+            <article class="phase" aria-labelledby="fase-evaluacion">
+              <div class="icon">E</div>
+              <div>
+                <h3 id="fase-evaluacion">Evaluación</h3>
+                <p>Revisión continua del proceso y ajustes necesarios para mejorar el aprendizaje.</p>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <aside class="infographic" aria-label="Infografía del ciclo ADDIE">
+          <svg class="cycle-svg" viewBox="0 0 260 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="addieTitle">
+            <title id="addieTitle">Ciclo ADDIE</title>
+            <defs>
+              <linearGradient id="g1" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0%" stop-color="#67a7e9"/>
+                <stop offset="100%" stop-color="#1e63b8"/>
+              </linearGradient>
+            </defs>
+            <g transform="translate(130,130)">
+              <circle cx="0" cy="0" r="100" fill="none" stroke="url(#g1)" stroke-width="12" stroke-linecap="round" />
+
+              <!-- Positions for five labels -->
+              <g font-family="Poppins, sans-serif" font-weight="600" font-size="12" fill="#073266" text-anchor="middle">
+                <text x="0" y="-95">Análisis</text>
+                <text x="80" y="-25">Diseño</text>
+                <text x="50" y="60">Desarrollo</text>
+                <text x="-50" y="60">Implementación</text>
+                <text x="-80" y="-25">Evaluación</text>
+              </g>
+
+              <!-- Arrows: simple curved paths -->
+              <g stroke="#1e63b8" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M0,-100 A100,100 0 0,1 86,-50" opacity="0.9" />
+                <path d="M96,-40 A100,100 0 0,1 58,84" opacity="0.9" />
+                <path d="M46,94 A100,100 0 0,1 -46,94" opacity="0.9" />
+                <path d="M-56,84 A100,100 0 0,1 -96,-40" opacity="0.9" />
+                <path d="M-86,-50 A100,100 0 0,1 0,-100" opacity="0.9" />
+              </g>
+            </g>
+          </svg>
+          <div style="text-align:center; max-width:220px; font-size:0.95rem; color:#083b66">Representación cíclica de las cinco fases de ADDIE. El carácter iterativo permite volver a fases previas según los hallazgos de la evaluación.</div>
+        </aside>
+      </section>
+
+      <section id="ventajas">
+        <h2>💡 Ventajas del modelo ADDIE</h2>
+        <div class="advantages">
+          <div class="chip">Adaptable a cualquier contexto educativo</div>
+          <div class="chip">Permite la mejora continua</div>
+          <div class="chip">Promueve decisiones basadas en evidencia</div>
+          <div class="chip">Se integra con entornos virtuales (Moodle, Canvas, Chamilo)</div>
+          <div class="chip">Refuerza la coherencia entre objetivos, contenidos y evaluación</div>
+        </div>
+      </section>
+
+      <section id="aplicaciones">
+        <h2>🧠 Aplicaciones prácticas</h2>
+        <p>El modelo ADDIE puede aplicarse en diversos escenarios pedagógicos y formativos. Algunos ejemplos:</p>
+        <ul>
+          <li>Diseño de cursos universitarios virtuales: estructura de módulos, temporización, evaluación y recursos multimedia.</li>
+          <li>Formación docente en educación digital: diseño de itinerarios de formación y evidencias de aprendizaje.</li>
+          <li>Capacitación en entornos corporativos: programas de inducción, capacitación técnica y evaluación por competencias.</li>
+        </ul>
+      </section>
+
+      <section id="referencias">
+        <h2>📖 Referencias (APA 7)</h2>
+        <div class="refs">
+          <p class="cite">Área, M., &amp; Adell, J. (2021). <em>La educación digital: De la enseñanza presencial a la enseñanza en línea</em>. Editorial Síntesis.</p>
+          <p class="cite">Molenda, M. (2003). In search of the elusive ADDIE model. <em>Performance Improvement, 42</em>(5), 34–36. https://doi.org/10.1002/pfi.4930420508</p>
+        </div>
+      </section>
+
+      <footer>
+        <div>Creado por <strong>Ing. Pablo Dasilva Villar</strong> y <strong>Jair González Padilla</strong> · 2025</div>
+        <div><a class="button-download" href="#" onclick="downloadHTML()">Descargar .html</a></div>
+      </footer>
+
+    </main>
+  </div>
+
+  <script>
+    function downloadHTML(){
+      const content = `<!doctype html>\n` + document.documentElement.outerHTML;
+      const blob = new Blob([content], {type: 'text/html'});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url; a.download = 'Modelo_ADDIE_Justificacion_2025.html';
+      document.body.appendChild(a); a.click(); a.remove();
+      URL.revokeObjectURL(url);
+    }
+  </script>
+</body>
+</html>
